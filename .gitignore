@@ -1,0 +1,11 @@
+# Terraform state files - never commit these!
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.tfvars
+
+# Crash log files
+crash.log
+
+# Sensitive files
+*.pem
